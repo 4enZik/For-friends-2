@@ -22,7 +22,7 @@ btnCompliment.addEventListener('click', () => {
 });
 
 btnSurprise.addEventListener('click', () => {
-    dynamicText.textContent = "🎈 А может мгоняем опять как-нибудь на коньки или на картинг?)🎈";
+    dynamicText.textContent = "🎈 А может cгоняем опять как-нибудь на коньки или на картинг?)🎈";
     dynamicText.classList.remove('hidden');
     
     // Эффект конфетти прямо в консоли или можно добавить анимацию
